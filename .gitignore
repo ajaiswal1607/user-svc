@@ -1,0 +1,67 @@
+# Gradle build files
+.gradle/
+build/
+/out/
+
+# Gradle wrapper - keep the properties, but ignore the jar if you prefer
+# (most projects commit the wrapper jar; uncomment to ignore it)
+# gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# JAR / WAR / EAR
+*.jar
+*.war
+*.ear
+
+# Spring Boot
+bootJar/
+
+# Temporary files
+tmp/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Misc
+.gradle
+
+# Ignore build output directories (safe blanket rule)
+**/build/
+
+# IDE/editor folders
+.vscode/
+
+# Ensure node_modules is ignored if frontend is added
+node_modules/
+
+# Coverage
+coverage/
+
+# IntelliJ caches
+/.idea/
+
+# Resolved main class file sometimes produced by build
+resolvedMainClassName
+
